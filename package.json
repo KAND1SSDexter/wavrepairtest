@@ -1,0 +1,9 @@
+{
+  "name": "wav-repair-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "48 kHz WAV Repair & Live Web Audio Mastering Studio",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
